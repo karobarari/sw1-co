@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+/*
+  SW1 & Co — design tokens
+  Pulled from the brand mockup: warm greige paper, near-black ink,
+  and the three bottle tones (noir, blush, sand).
+*/
+@theme {
+  --color-paper: #ece7e0;
+  --color-paper-deep: #e3ddd4;
+  --color-ink: #1c1a17;
+  --color-ink-soft: #4a453e;
+  --color-muted: #8a8278;
+  --color-line: #d4cdc2;
+  --color-noir: #1a1815;
+  --color-blush: #e6c4cb;
+  --color-sand: #d2cabb;
+
+  --font-display: var(--font-bodoni), Georgia, serif;
+  --font-sans: var(--font-jost), system-ui, sans-serif;
+
+  --tracking-label: 0.22em;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  /* Subtle paper grain for texture */
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");
+}
+
+/* Utility: tracked uppercase label */
+.label {
+  font-family: var(--font-sans);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-label);
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
+/* Reveal-on-load animation */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  opacity: 0;
+  animation: rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
