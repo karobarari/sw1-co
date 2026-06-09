@@ -6,15 +6,15 @@ import { products } from "@/data/products";
 
 export default function FeaturedProducts() {
   return (
-    <section className="py-20 md:py-28">
-      <Container>
+    <section className="p-16 md:py-28">
+      <Container >
         <div className="mb-14 text-center">
           <p className="label text-muted">The Collection</p>
           <h2 className="font-display mt-3 text-4xl md:text-5xl">
             Three scents. One signature.
           </h2>
         </div>
-        <div className="grid gap-10 md:grid-cols-3">
+        <div className="grid gap-10 md:grid-cols-3 rounded-lg">
           {products.map((p, i) => (
             <Reveal key={p.handle} delay={i * 120}>
               <ProductCard product={p} />

@@ -67,7 +67,7 @@ export function GiftIcon(props: SVGProps<SVGSVGElement>) {
 // rather than currentColor.
 export function FlagIcon(props: SVGProps<SVGSVGElement>) {
   return (
-    <svg viewBox="0 0 56 40" aria-hidden="true" {...props}>
+    <svg viewBox="0 0 56 56" aria-hidden="true" {...props}>
       <defs>
         <clipPath id="ujFlagClip">
           <rect width="60" height="30" />

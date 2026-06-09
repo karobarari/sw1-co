@@ -18,20 +18,20 @@ export default function Hero() {
         <div className="grid items-center gap-10 md:grid-cols-2">
           {/* Copy */}
           <div className="reveal" style={{ animationDelay: "0.05s" }}>
-            <h1 className="font-display text-6xl leading-[0.95] md:text-7xl lg:text-8xl">
+            <h1 className="font-display text-5xl leading-[0.95] md:text-6xl lg:text-7xl ">
               Simplicity
               <br />
               is Iconic.
             </h1>
             <div className="my-7 h-px w-16 bg-ink" />
-            <p className="font-display text-xl text-ink-soft">
+            <p className="font-sans text-xl">
               Timeless fragrances.
               <br />
               Designed in London.
             </p>
             <Link
               href="/shop"
-              className="label mt-9 inline-block bg-ink px-9 py-4 text-paper transition-opacity hover:opacity-85"
+              className="label mt-9 inline-block bg-ink px-6 md:px-9 py-4 text-paper transition-opacity hover:opacity-85"
             >
               Discover the Collection
             </Link>
@@ -53,7 +53,7 @@ export default function Hero() {
             </div>
             {/* Plinth */}
             <div
-              className="absolute -bottom-6 left-1/2 h-6 w-[110%] -translate-x-1/2 rounded-[50%]"
+              className="absolute py -bottom-6 left-1/2 h-6 w-[110%] -translate-x-1/2 rounded-[50%]"
               style={{
                 background:
                   "radial-gradient(50% 100% at 50% 0%, rgba(0,0,0,0.10), transparent 70%)",

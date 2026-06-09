@@ -47,8 +47,10 @@ export default function Header() {
 
           {/* Logo */}
           <Link href="/" className="flex flex-col items-center leading-none">
-            <span className="font-display text-2xl tracking-tight">SW1</span>
-            <span className="font-display text-base tracking-tight">
+            <span className="font-display text-4xl font-bold tracking-tight">
+              SW1
+            </span>
+            <span className="font-display text-2xl font-semibold tracking-tight">
               &amp; Co.
             </span>
           </Link>

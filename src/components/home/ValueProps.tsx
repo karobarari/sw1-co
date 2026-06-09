@@ -31,15 +31,15 @@ const props = [
 
 export default function ValueProps() {
   return (
-    <section className="border-y border-line">
+    <section className="border-y border-line ">
       <Container>
-        <div className="grid grid-cols-2 md:grid-cols-4">
+        <div className="grid grid-cols-2 md:grid-cols-4 px-2 md:px-6">
           {props.map((p, i) => {
             const Icon = p.icon;
             return (
               <div
                 key={p.title}
-                className={`px-2 py-8 md:px-6 ${
+                className={`px-1 py-8 md:px-6 ${
                   i !== 0 ? "md:border-l md:border-line" : ""
                 }`}
               >
