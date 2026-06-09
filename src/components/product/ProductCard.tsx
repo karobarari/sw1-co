@@ -6,7 +6,7 @@ export default function ProductCard({ product }: { product: Product }) {
   const from = Math.min(...product.sizes.map((s) => s.price));
   return (
     <Link href={`/products/${product.handle}`} className="group block">
-      <div className="relative flex aspect-[4/5] items-center justify-center overflow-hidden bg-paper-deep rounded-lg  border-cream border-1 shadow-2xl transition-shadow hover:shadow-lg">
+      <div className="relative flex aspect-[4/5] items-center justify-center overflow-hidden bg-paper-deep rounded-lg  border-white border-1 shadow-2xl transition-shadow hover:shadow-lg">
         <div className="transition-transform duration-700 ease-out group-hover:scale-[1.06] sha">
           <Bottle tone={product.tone} number={product.number} size="sm" />
         </div>
