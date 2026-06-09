@@ -20,6 +20,9 @@
   --font-sans: var(--font-jost), system-ui, sans-serif;
 
   --tracking-label: 0.22em;
+
+   --font-sans: ui-sans-serif, system-ui, -apple-system, "Helvetica Neue",
+    Helvetica, Arial, sans-serif;
 }
 
 * {
